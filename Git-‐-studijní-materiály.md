@@ -1,1 +1,11 @@
-Welcome to the github-tz-is-2024-sk1 wiki!
+## Zakladni git prikazy
+- git clone
+- git fetch
+- git branch
+- git pull
+- git push
+
+
+
+
+
